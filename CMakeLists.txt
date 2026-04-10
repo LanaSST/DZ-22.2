@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.22.0)
+project(my_second_cmake_project)
+set(HEADERS_FILES EquilateralTriangle.h Figure.h IsoscelesTriangle.h Parallelogram.h Quadrangle.h Rectangle.h Rhomb.h RightAngledTriangle.h Square.h Triangle.h)
+set(SOURCES_FILES EquilateralTriangle.cpp Figure.cpp IsoscelesTriangle.cpp Parallelogram.cpp Quadrangle.cpp Rectangle.cpp Rhomb.cpp RightAngledTriangle.cpp Square.cpp Triangle.cpp)
+message("this is my cmake!!!")
+add_executable(my_second_cmake_project ${HEADERS_FILES} ${SOURCES_FILES} Source22.2.cpp)
